@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#060818">
+<title>Sınır Hattı · Retro piksel uzay arcade oyunu</title>
+<meta name="description" content="Kenardan hat çiz, uzay canavarını sıkıştır, 200 bölümde gizli piksel resimleri aç. iPhone ve iPad için retro arcade oyunu.">
+<meta property="og:title" content="Sınır Hattı · Edge Claim">
+<meta property="og:description" content="Canavarı sıkıştır, alanı kapat, gizli resmi aç. 200 bölüm, 20 dünya.">
+<meta property="og:image" content="https://techmorasoftware.github.io/sinir-hatti/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://techmorasoftware.github.io/sinir-hatti/">
+<link rel="canonical" href="https://techmorasoftware.github.io/sinir-hatti/">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/pixelify-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="40" height="40"><span data-i18n="brand">SINIR HATTI</span></a>
+    <span class="grow"></span>
+    <a class="toplink" href="#features" data-i18n="navFeatures">Özellikler</a>
+    <a class="toplink" href="privacy/" data-i18n="navPrivacy">Gizlilik</a>
+    <div class="seg" role="group" aria-label="Dil / Language">
+      <button type="button" data-l="tr" aria-pressed="true">TR</button>
+      <button type="button" data-l="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="chip" data-i18n="chip">Retro piksel uzay arcade</span>
+        <h1 class="logo"><span data-i18n="title1">SINIR</span><span data-i18n="title2">HATTI</span></h1>
+        <p class="tag" data-i18n="tagline">Canavarı sıkıştır, alanı kapat, gizli resmi aç.</p>
+        <p class="lead" data-i18n="lead">Salon oyunlarının efsane alan kapatma türü, retro piksel bir uzay macerası olarak geri döndü. Kenardan hat çiz, kenara geri bağla; canavarın olmadığı taraf senin olur.</p>
+        <div class="cta">
+          <a class="btn gold big" id="cta-ios" aria-disabled="true"><span><small data-i18n="soon">YAKINDA</small>App Store</span></a>
+          <a class="btn big" id="cta-android" aria-disabled="true"><span><small data-i18n="soon">YAKINDA</small>Google Play</span></a>
+        </div>
+        <ul class="facts">
+          <li><b>200</b><span data-i18n="fLevels">bölüm</span></li>
+          <li><b>20</b><span data-i18n="fWorlds">dünya</span></li>
+          <li><b>12</b><span data-i18n="fShips">gemi</span></li>
+          <li><b>5</b><span data-i18n="fLangs">dil</span></li>
+        </ul>
+      </div>
+
+      <figure class="card cab glow">
+        <div class="hud" aria-hidden="true">
+          <span class="lvl" data-i18n="demoLevel">BÖLÜM 1</span>
+          <div class="gmeter">
+            <div class="gtop"><b id="d-pct">%0</b><span data-i18n="demoTarget">hedef %65</span></div>
+            <div class="gbar"><i id="d-fill"></i><s></s></div>
+          </div>
+          <div class="lives"><i></i><i></i><i></i></div>
+        </div>
+        <canvas id="demo" width="192" height="192" role="img" aria-label="Oyunun nasıl oynandığını gösteren animasyon"></canvas>
+        <figcaption data-i18n="demoCap">Oyun böyle oynanır</figcaption>
+      </figure>
+    </section>
+
+    <section id="how">
+      <div class="sec-h"><h2 data-i18n="howTitle">Nasıl oynanır</h2><i></i></div>
+      <div class="steps">
+        <div class="card step"><h3 data-i18n="s1t">Hattı çiz</h3><p data-i18n="s1">Gemin parlak kenar çizgisinde dolaşır. Karanlık alana girince arkasında bir hat bırakır.</p></div>
+        <div class="card step"><h3 data-i18n="s2t">Alanı kapat</h3><p data-i18n="s2">Hattı yeniden kenara bağla. Canavarın olmadığı taraf senin olur ve altındaki gizli resim açılır.</p></div>
+        <div class="card step"><h3 data-i18n="s3t">Canavardan kaç</h3><p data-i18n="s3">Çizerken canavar ya da yardımcıları hattına değerse bir can gider. Hedef yüzdeye ulaş, bölümü bitir.</p></div>
+      </div>
+    </section>
+
+    <section id="features">
+      <div class="sec-h"><h2 data-i18n="featTitle">Özellikler</h2><i></i></div>
+      <div class="feats">
+        <div class="card feat"><svg class="pix" data-ic="star" data-c="#ffd23f"></svg><h3 data-i18n="f1t">200 bölüm, 20 dünya</h3><p data-i18n="f1">Her bölümde yeni bir piksel uzay manzarası ve artan zorluk.</p></div>
+        <div class="card feat"><svg class="pix" data-ic="boss" data-c="#ff5fd2"></svg><h3 data-i18n="f2t">Boss savaşları</h3><p data-i18n="f2">Her onuncu bölümde hattına saldıran, bölünen ve hızlanan bir boss.</p></div>
+        <div class="card feat"><svg class="pix" data-ic="pic" data-c="#59e3ff"></svg><h3 data-i18n="f3t">Koleksiyon albümü</h3><p data-i18n="f3">Açtığın 200 resmi albümde topla, set ödüllerini al.</p></div>
+        <div class="card feat"><svg class="pix" data-ic="gift" data-c="#ffd23f"></svg><h3 data-i18n="f4t">Her gün ödül</h3><p data-i18n="f4">7 günlük takvim, günlük 3 görev, sandıklar ve günün bölümü.</p></div>
+        <div class="card feat"><svg class="pix" data-ic="ship" data-c="#59e3ff"></svg><h3 data-i18n="f5t">Hangar</h3><p data-i18n="f5">12 farklı gemi ve 7 kalıcı yükseltmeyle kendi tarzını kur.</p></div>
+        <div class="card feat"><svg class="pix" data-ic="box" data-c="#5fe08a"></svg><h3 data-i18n="f6t">Kombo ve gizem kutuları</h3><p data-i18n="f6">Hızlı kapatmalar kombo yapar; kutulardan kalkan, hız ve ek can çıkar.</p></div>
+        <div class="card feat"><svg class="pix" data-ic="joy" data-c="#ff4a3d"></svg><h3 data-i18n="f7t">İki kontrol seçeneği</h3><p data-i18n="f7">Ekranda kaydırma ya da arcade joystick, üç hassasiyet ayarıyla.</p></div>
+        <div class="card feat"><svg class="pix" data-ic="globe" data-c="#5fe08a"></svg><h3 data-i18n="f8t">İnternetsiz, 5 dilde</h3><p data-i18n="f8">Türkçe, İngilizce, İspanyolca, Arapça ve Japonca. Dikey ya da yatay oynanır.</p></div>
+      </div>
+    </section>
+
+    <section id="worlds">
+      <div class="sec-h"><h2 data-i18n="worldTitle">20 dünya</h2><i></i></div>
+      <div class="card path" id="path"></div>
+    </section>
+
+    <section>
+      <div class="card final">
+        <h2 data-i18n="finalTitle">Sınırı çizmeye hazır mısın?</h2>
+        <p class="muted" data-i18n="finalText">Ücretsiz oynanır. Reklam içerir; tek seferlik satın almayla reklamlar kaldırılabilir.</p>
+        <div class="cta">
+          <a class="btn gold big" id="cta-ios2" aria-disabled="true"><span><small data-i18n="soon">YAKINDA</small>App Store</span></a>
+          <a class="btn big" id="cta-android2" aria-disabled="true"><span><small data-i18n="soon">YAKINDA</small>Google Play</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> TECHMORA · Sınır Hattı · Edge Claim</span>
+    <span class="grow"></span>
+    <a href="mailto:info@techmorainvest.com">info@techmorainvest.com</a>
+    <a href="privacy/" data-i18n="privacy">Gizlilik politikası</a>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
